@@ -47,7 +47,8 @@ PROGRAM_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "program
 
 def main():
     pygame.init()
-    screen = pygame.display.set_mode((W, H + 60))  # 下60pxはテレメトリ帯
+    #screen = pygame.display.set_mode((W, H + 60))  # 下60pxはテレメトリ帯
+    screen = pygame.display.set_mode((W, H + 60), pygame.SCALED | pygame.RESIZABLE)
     pygame.display.set_caption("LUNA ROVER SIM — Python版")
     clock = pygame.time.Clock()
 
